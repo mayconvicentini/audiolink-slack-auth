@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p>Connecting to Slack...</p>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const code = params.get('code');
+  if (code) {
+    window.location.href = 'http://localhost:8765/callback?code=' + code;
+  } else {
+    document.body.innerHTML = '<p>Error: no code received from Slack.</p>';
+  }
+</script>
+</body>
+</html>
