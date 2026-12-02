@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
-  "url": "https://github.com/mayconaudiolinkdev/audiolink-slack-manager-releases/releases/latest",
-  "notes": "AudioLink Slack Manager v4.0 — redesigned, signed & notarized, and more secure."
+  "version": "4.1",
+  "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/latest",
+  "notes": "- Fixes sign-in. Version 4.0 can no longer sign in, so please install this version.\n- Update checks work again: from now on the app tells you when a newer version is available."
 }
